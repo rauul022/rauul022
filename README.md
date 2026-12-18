@@ -29,21 +29,7 @@ Me interesa especialmente la combinación de ingeniería, desarrollo de software
 
 [EN DESARROLLO] Mod de Minecraft desarrollado en Java con NeoForge, centrado en ampliar las mecánicas y el contenido del juego manteniendo su estilo vanilla. Incluye bloques, objetos, cultivos, mecánicas personalizadas y generación automática de recursos.
 
-### Simulación radar y procesamiento de señal
-
-Proyectos de simulación en MATLAB: procesamiento Range-Doppler, filtrado adaptado, detección CFAR, seguimiento de blancos y técnicas de clasificación mediante machine learning.
-
-### Radar multifunción y gestión de recursos
-
-Desarrollo de herramientas de simulación para analizar políticas de planificación de tareas de búsqueda, confirmación y seguimiento en radares multifunción.
-
-### Electrónica, SDR y FPGA
-
-Proyectos académicos y personales de radio definida por software con HackRF y GNU Radio, diseño de circuitos con KiCad y sistemas digitales con VHDL y FPGA.
-
-> Algunos proyectos son académicos o personales y todavía no disponen de repositorio público. No se incluyen desarrollos ni información interna de mi empresa.
-
-## 📊 Actividad de desarrollo
+## 📊 Actividad
 
 ![Calendario de commits de mis repositorios públicos, todas las ramas](assets/activity.svg)
 
