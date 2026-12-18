@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 195" width="794" height="195" role="img" aria-labelledby="title desc">
-<title id="title">Actividad de commits: 5</title>
-<desc id="desc">5 commits en 2 días, entre 2025-12-19 y 2026-12-18, repositorios públicos y todas las ramas actuales.</desc>
+<title id="title">Actividad de commits: 50</title>
+<desc id="desc">50 commits en 21 días, entre 2025-12-19 y 2026-12-18, repositorios públicos y todas las ramas actuales.</desc>
 <style>.panel{fill:#ffffff;stroke:#d0d7de}.label{fill:#57606a;font:11px system-ui,sans-serif}.heading{fill:#24292f;font:600 16px system-ui,sans-serif}.l0{fill:#eaeef2}.l1{fill:#9be9a8}.l2{fill:#40c463}.l3{fill:#30a14e}.l4{fill:#216e39}@media(prefers-color-scheme:dark){.panel{fill:#0d1117;stroke:#30363d}.label{fill:#c9d1d9}.heading{fill:#f0f6fc}.l0{fill:#21262d}.l1{fill:#0e4429}.l2{fill:#006d32}.l3{fill:#26a641}.l4{fill:#39d353}}</style>
 <rect class="panel" x=".5" y=".5" width="793" height="194" rx="9"/>
 <text class="heading" x="16" y="24">Actividad de commits · todas las ramas</text>
-<text class="label" x="16" y="41">5 commits · 2 días activos · mejor racha: 1 días</text>
+<text class="label" x="16" y="41">50 commits · 21 días activos · mejor racha: 5 días</text>
 <text class="label" x="10" y="70">Lun</text>
 <text class="label" x="10" y="98">Mié</text>
 <text class="label" x="10" y="126">Vie</text>
@@ -345,46 +345,46 @@
 <rect class="l0" x="681" y="131" width="11" height="11" rx="2"><title>2026-11-07: 0 commits</title></rect>
 <rect class="l0" x="681" y="145" width="11" height="11" rx="2"><title>2026-11-08: 0 commits</title></rect>
 <rect class="l0" x="695" y="61" width="11" height="11" rx="2"><title>2026-11-09: 0 commits</title></rect>
-<rect class="l0" x="695" y="75" width="11" height="11" rx="2"><title>2026-11-10: 0 commits</title></rect>
-<rect class="l0" x="695" y="89" width="11" height="11" rx="2"><title>2026-11-11: 0 commits</title></rect>
-<rect class="l1" x="695" y="103" width="11" height="11" rx="2"><title>2026-11-12: 1 commits</title></rect>
+<rect class="l2" x="695" y="75" width="11" height="11" rx="2"><title>2026-11-10: 4 commits</title></rect>
+<rect class="l1" x="695" y="89" width="11" height="11" rx="2"><title>2026-11-11: 1 commits</title></rect>
+<rect class="l1" x="695" y="103" width="11" height="11" rx="2"><title>2026-11-12: 2 commits</title></rect>
 <rect class="l0" x="695" y="117" width="11" height="11" rx="2"><title>2026-11-13: 0 commits</title></rect>
-<rect class="l0" x="695" y="131" width="11" height="11" rx="2"><title>2026-11-14: 0 commits</title></rect>
-<rect class="l0" x="695" y="145" width="11" height="11" rx="2"><title>2026-11-15: 0 commits</title></rect>
-<rect class="l0" x="709" y="61" width="11" height="11" rx="2"><title>2026-11-16: 0 commits</title></rect>
-<rect class="l0" x="709" y="75" width="11" height="11" rx="2"><title>2026-11-17: 0 commits</title></rect>
-<rect class="l0" x="709" y="89" width="11" height="11" rx="2"><title>2026-11-18: 0 commits</title></rect>
+<rect class="l1" x="695" y="131" width="11" height="11" rx="2"><title>2026-11-14: 1 commits</title></rect>
+<rect class="l1" x="695" y="145" width="11" height="11" rx="2"><title>2026-11-15: 2 commits</title></rect>
+<rect class="l1" x="709" y="61" width="11" height="11" rx="2"><title>2026-11-16: 2 commits</title></rect>
+<rect class="l1" x="709" y="75" width="11" height="11" rx="2"><title>2026-11-17: 1 commits</title></rect>
+<rect class="l1" x="709" y="89" width="11" height="11" rx="2"><title>2026-11-18: 1 commits</title></rect>
 <rect class="l0" x="709" y="103" width="11" height="11" rx="2"><title>2026-11-19: 0 commits</title></rect>
-<rect class="l0" x="709" y="117" width="11" height="11" rx="2"><title>2026-11-20: 0 commits</title></rect>
-<rect class="l0" x="709" y="131" width="11" height="11" rx="2"><title>2026-11-21: 0 commits</title></rect>
+<rect class="l2" x="709" y="117" width="11" height="11" rx="2"><title>2026-11-20: 3 commits</title></rect>
+<rect class="l1" x="709" y="131" width="11" height="11" rx="2"><title>2026-11-21: 1 commits</title></rect>
 <rect class="l0" x="709" y="145" width="11" height="11" rx="2"><title>2026-11-22: 0 commits</title></rect>
 <rect class="l0" x="723" y="61" width="11" height="11" rx="2"><title>2026-11-23: 0 commits</title></rect>
 <rect class="l0" x="723" y="75" width="11" height="11" rx="2"><title>2026-11-24: 0 commits</title></rect>
 <rect class="l0" x="723" y="89" width="11" height="11" rx="2"><title>2026-11-25: 0 commits</title></rect>
 <rect class="l0" x="723" y="103" width="11" height="11" rx="2"><title>2026-11-26: 0 commits</title></rect>
-<rect class="l0" x="723" y="117" width="11" height="11" rx="2"><title>2026-11-27: 0 commits</title></rect>
+<rect class="l1" x="723" y="117" width="11" height="11" rx="2"><title>2026-11-27: 1 commits</title></rect>
 <rect class="l0" x="723" y="131" width="11" height="11" rx="2"><title>2026-11-28: 0 commits</title></rect>
 <rect class="l0" x="723" y="145" width="11" height="11" rx="2"><title>2026-11-29: 0 commits</title></rect>
-<rect class="l0" x="737" y="61" width="11" height="11" rx="2"><title>2026-11-30: 0 commits</title></rect>
+<rect class="l1" x="737" y="61" width="11" height="11" rx="2"><title>2026-11-30: 2 commits</title></rect>
 <text class="label" x="737" y="54">Dic</text>
 <rect class="l0" x="737" y="75" width="11" height="11" rx="2"><title>2026-12-01: 0 commits</title></rect>
 <rect class="l0" x="737" y="89" width="11" height="11" rx="2"><title>2026-12-02: 0 commits</title></rect>
 <rect class="l0" x="737" y="103" width="11" height="11" rx="2"><title>2026-12-03: 0 commits</title></rect>
-<rect class="l0" x="737" y="117" width="11" height="11" rx="2"><title>2026-12-04: 0 commits</title></rect>
-<rect class="l0" x="737" y="131" width="11" height="11" rx="2"><title>2026-12-05: 0 commits</title></rect>
-<rect class="l0" x="737" y="145" width="11" height="11" rx="2"><title>2026-12-06: 0 commits</title></rect>
-<rect class="l0" x="751" y="61" width="11" height="11" rx="2"><title>2026-12-07: 0 commits</title></rect>
+<rect class="l1" x="737" y="117" width="11" height="11" rx="2"><title>2026-12-04: 2 commits</title></rect>
+<rect class="l1" x="737" y="131" width="11" height="11" rx="2"><title>2026-12-05: 1 commits</title></rect>
+<rect class="l2" x="737" y="145" width="11" height="11" rx="2"><title>2026-12-06: 3 commits</title></rect>
+<rect class="l1" x="751" y="61" width="11" height="11" rx="2"><title>2026-12-07: 2 commits</title></rect>
 <rect class="l0" x="751" y="75" width="11" height="11" rx="2"><title>2026-12-08: 0 commits</title></rect>
-<rect class="l0" x="751" y="89" width="11" height="11" rx="2"><title>2026-12-09: 0 commits</title></rect>
+<rect class="l1" x="751" y="89" width="11" height="11" rx="2"><title>2026-12-09: 2 commits</title></rect>
 <rect class="l0" x="751" y="103" width="11" height="11" rx="2"><title>2026-12-10: 0 commits</title></rect>
-<rect class="l0" x="751" y="117" width="11" height="11" rx="2"><title>2026-12-11: 0 commits</title></rect>
-<rect class="l0" x="751" y="131" width="11" height="11" rx="2"><title>2026-12-12: 0 commits</title></rect>
+<rect class="l2" x="751" y="117" width="11" height="11" rx="2"><title>2026-12-11: 4 commits</title></rect>
+<rect class="l1" x="751" y="131" width="11" height="11" rx="2"><title>2026-12-12: 2 commits</title></rect>
 <rect class="l0" x="751" y="145" width="11" height="11" rx="2"><title>2026-12-13: 0 commits</title></rect>
-<rect class="l0" x="765" y="61" width="11" height="11" rx="2"><title>2026-12-14: 0 commits</title></rect>
+<rect class="l3" x="765" y="61" width="11" height="11" rx="2"><title>2026-12-14: 6 commits</title></rect>
 <rect class="l0" x="765" y="75" width="11" height="11" rx="2"><title>2026-12-15: 0 commits</title></rect>
 <rect class="l0" x="765" y="89" width="11" height="11" rx="2"><title>2026-12-16: 0 commits</title></rect>
 <rect class="l0" x="765" y="103" width="11" height="11" rx="2"><title>2026-12-17: 0 commits</title></rect>
-<rect class="l2" x="765" y="117" width="11" height="11" rx="2"><title>2026-12-18: 4 commits</title></rect>
+<rect class="l3" x="765" y="117" width="11" height="11" rx="2"><title>2026-12-18: 7 commits</title></rect>
 <text class="label" x="16" y="180">19/12/2025 – 18/12/2026</text>
 <text class="label" x="633" y="180">Menos</text>
 <rect class="l0" x="671" y="170" width="11" height="11" rx="2"/>
