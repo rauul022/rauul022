@@ -1,58 +1,57 @@
-## 👋Hola, bienvenidos a mi perfil!
+# 👋 ¡Hola! Soy Raúl González
 
-Me acabo de graduar en Ingeniería Electrónica de Comunicaciones y estoy con muchas ganas de arrancar mi camino profesional. Soy una persona responsable, con iniciativa y que disfruta trabajando en equipo. Siempre estoy buscando aprender algo nuevo y enfrentar retos que me ayuden a mejorar y crecer. Me motiva seguir desarrollando mis habilidades y dar lo mejor de mí en cada proyecto en el que me involucro.
+**Ingeniero de sistemas radar | Ingeniería Electrónica de Comunicaciones | Máster en Ingeniería de Telecomunicación**
 
-Este perfil de GitHub es donde voy a compartir los proyectos que vaya creando, ya sea de software, hardware o cualquier idea que me parezca interesante. También tengo interés en desarrollar herramientas y servicios tipo SaaS (Software como Servicio) que puedan ser útiles para otras personas.
+Soy graduado en Ingeniería Electrónica de Comunicaciones por la Universidad Complutense de Madrid (UCM). Actualmente trabajo como ingeniero de sistemas radar en Indra y curso el Máster Universitario en Ingeniería de Telecomunicación en UNIR.
 
----
+Me interesa especialmente la combinación de ingeniería, desarrollo de software y procesamiento de señal. Disfruto diseñando simuladores, explorando nuevas tecnologías y convirtiendo ideas en proyectos funcionales, tanto profesionales como personales.
 
-```bash
-echo "Iniciando perfil de Raul..."
+## 🚀 En qué estoy trabajando
 
-ROLE="Ingeniero recién graduado"
-FOCUS="Aprender, crear, compartir"
-TOOLS=("Software" "Hardware" "SaaS")
-VALUES=("Responsabilidad" "Trabajo en equipo" "Motivación")
+- Sistemas radar, procesamiento digital de señal y simulación.
+- Gestión de recursos en radares multifunción (RRM) y técnicas cognitivas basadas en machine learning.
+- Desarrollo de software y modding de Minecraft con Java y NeoForge.
+- Formación continua en telecomunicaciones, FPGA y sistemas RF.
 
-echo "Rol: $ROLE"
-echo "Enfoque actual: $FOCUS"
-echo "Intereses: ${TOOLS[@]}"
-echo "Valores personales: ${VALUES[@]}"
+## 🧰 Tecnologías y herramientas
 
-```
-
----
-
-## 🧰 Mis herramientas
-
-- Lenguajes: `Python`, `Java`, `JavaScript`, `HTML/CSS`, `Bash`, `C`, `C++`
-- Frameworks & Librerías: `Spring Boot`, `React`, `Tailwind`, `Node.js`, `Flask`, `NumPy`, `Pandas`
-- Bases de datos: `PostgreSQL`, `Supabase`, `Firebase`, `MySQL`, `MongoDB` 
-- Otros: `Linux`, `Git`, `Docker`, `VS Code`, `MATLAB`, `Arduino`, `LTspice`, `IntelliJ`
-
----
+| Área | Tecnologías |
+|---|---|
+| Programación y scripting | Python, MATLAB, Java, C, Bash |
+| Señal, RF y electrónica | MATLAB, GNU Radio, CST Studio Suite, LTspice, KiCad |
+| Hardware y sistemas digitales | VHDL, FPGA, Raspberry Pi, Arduino |
+| Desarrollo y herramientas | NeoForge, Gradle, Git, Linux, IntelliJ IDEA, VS Code |
+| Datos y desarrollo web | SQL, PostgreSQL, JavaScript, HTML/CSS |
 
 ## 📂 Proyectos destacados
 
-Algunos de los proyectos en los que he trabajado o estoy desarrollando:
+### [Vanilla Additions](https://github.com/rauul022/Vanilla_Additions_26.X)
 
-*(Pendiente de actualizar...)*
+[EN DESARROLLO] Mod de Minecraft desarrollado en Java con NeoForge, centrado en ampliar las mecánicas y el contenido del juego manteniendo su estilo vanilla. Incluye bloques, objetos, cultivos, mecánicas personalizadas y generación automática de recursos.
 
----
+### Simulación radar y procesamiento de señal
+
+Proyectos de simulación en MATLAB: procesamiento Range-Doppler, filtrado adaptado, detección CFAR, seguimiento de blancos y técnicas de clasificación mediante machine learning.
+
+### Radar multifunción y gestión de recursos
+
+Desarrollo de herramientas de simulación para analizar políticas de planificación de tareas de búsqueda, confirmación y seguimiento en radares multifunción.
+
+### Electrónica, SDR y FPGA
+
+Proyectos académicos y personales de radio definida por software con HackRF y GNU Radio, diseño de circuitos con KiCad y sistemas digitales con VHDL y FPGA.
+
+> Algunos proyectos son académicos o personales y todavía no disponen de repositorio público. No se incluyen desarrollos ni información interna de mi empresa.
+
+## 📊 Actividad de desarrollo
+
+![Calendario de commits de mis repositorios públicos, todas las ramas](assets/activity.svg)
+
+Calendario personalizado de los últimos 365 días. Incluye los commits de mi autoría identificados por GitHub en todas las ramas actuales de mis repositorios públicos, sin duplicar SHA. Se actualiza automáticamente mediante GitHub Actions.
 
 ## 📫 Contacto
 
-Algunas de mis redes sociales: 
+- 📧 [Email](mailto:gonzalezraul2002@gmail.com)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/raul-gonzalez-gomez-863139261/)
 
-- 📧 Email: _gonzalezraul2002@gmail.com_
-- 🐦 Twitter: _[@rauul_022](https://twitter.com/rauul_022)_
-- 🔗 LinkedIn: _[Raúl González](https://www.linkedin.com/in/raul-gonzalez-gomez-863139261/)_
-- 📅 Disponible para colaboraciones y proyectos freelance
-
----
-
-## 🌱 En constante crecimiento
-
-Este perfil irá creciendo a lo largo del tiempo. Gracias por pasarte por aquí!
-
- 
+Siempre abierto a aprender, compartir ideas y colaborar en proyectos de ingeniería y tecnología.
