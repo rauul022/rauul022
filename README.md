@@ -31,9 +31,9 @@ Me interesa especialmente la combinación de ingeniería, desarrollo de software
 
 ## 📊 Actividad
 
-![Calendario de commits de mis repositorios públicos, todas las ramas](assets/activity.svg)
+![Calendario de commits de todas las ramas de mis repositorios](assets/activity.svg)
 
-Calendario personalizado de los últimos 365 días. Incluye los commits de mi autoría identificados por GitHub en todas las ramas actuales de mis repositorios públicos, sin duplicar SHA. Se actualiza automáticamente mediante GitHub Actions.
+El calendario reúne mis commits de los últimos 365 días en todas las ramas actuales de mis repositorios públicos y privados autorizados. Cada commit identificado por GitHub como mío se cuenta una sola vez por SHA. GitHub Actions actualiza el calendario a diario y solo publica cifras agregadas.
 
 ## 📫 Contacto
 
