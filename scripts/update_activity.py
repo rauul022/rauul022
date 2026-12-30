@@ -1,4 +1,4 @@
-"""Generate a 365-day SVG from all current branches of owned public repos."""
+"""Generate a 365-day SVG from all current branches of accessible owned repos."""
 import json
 import os
 import re
@@ -31,10 +31,10 @@ def pages(path, **params):
         except HTTPError as exc:
             if exc.code == 409 and path.endswith('/commits'):
                 return  # Empty repository
-            raise RuntimeError(f'GitHub API HTTP {exc.code}: {path}. '
-                               'Check access or rate limits.') from exc
+            raise RuntimeError(f'GitHub API HTTP {exc.code}. '
+                               'Check access or rate limits.') from None
         if not isinstance(rows, list):
-            raise RuntimeError(f'Unexpected API response: {path}')
+            raise RuntimeError('Unexpected API response')
         yield from rows
         nxt = re.search(r'<([^>]+)>;\s*rel="next"', links)
         url = nxt.group(1) if nxt else None
@@ -47,10 +47,13 @@ def collect(user, start, end):
     counts = Counter()
     # Broad lower bound; GitHub filters by commit date server-side.
     since = (datetime.combine(start, time.min, TZ) - timedelta(days=2)).astimezone(timezone.utc)
-    repos = list(pages(f'/users/{quote(user, safe="")}/repos', type='owner'))
-    for repo in repos:
-        if repo.get('private') or repo['owner']['login'].lower() != user.lower():
+    if not os.environ.get('ACTIVITY_TOKEN'):
+        raise RuntimeError('Missing ACTIVITY_TOKEN')
+    private_access = False
+    for repo in pages('/user/repos', affiliation='owner', visibility='all'):
+        if repo['owner']['login'].lower() != user.lower():
             continue
+        private_access |= repo['private']
         full = quote(repo['full_name'], safe='/')
         heads = {branch['commit']['sha'] for branch in pages(f'/repos/{full}/branches')}
         for head in sorted(heads):
@@ -66,6 +69,8 @@ def collect(user, start, end):
                 seen.add(sha)
                 if start <= day <= end:
                     counts[day] += 1
+    if not private_access:
+        print('::warning::No private repositories visible. Check ACTIVITY_TOKEN selection.')
     return counts
 
 
@@ -91,7 +96,7 @@ def render(counts, start, end):
         best = max(best, streak)
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-labelledby="title desc">',
              f'<title id="title">Actividad de commits: {total}</title>',
-             f'<desc id="desc">{total} commits en {active} días, entre {start} y {end}, repositorios públicos y todas las ramas actuales.</desc>',
+             f'<desc id="desc">{total} commits en {active} días, entre {start} y {end}, todas las ramas actuales de los repositorios accesibles.</desc>',
              '<style>.panel{fill:#ffffff;stroke:#d0d7de}.label{fill:#57606a;font:11px system-ui,sans-serif}.heading{fill:#24292f;font:600 16px system-ui,sans-serif}' + css + '</style>',
              f'<rect class="panel" x=".5" y=".5" width="{width-1}" height="{height-1}" rx="9"/>',
              '<text class="heading" x="16" y="24">Actividad de commits · todas las ramas</text>',
@@ -129,4 +134,10 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except RuntimeError as exc:
+        raise SystemExit(str(exc)) from None
+    except Exception:
+        # Never expose private API URLs or response data in public Actions logs.
+        raise SystemExit('Calendar generation failed. Check API access and response format.') from None
